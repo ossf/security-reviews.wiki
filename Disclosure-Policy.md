@@ -1,12 +1,14 @@
 This page describes what types of content is acceptable to submit to this project
-for inclusion.
+for inclusion. Please note that the purpose of this project is not to be a vulnerability
+disclosure mechanism, but rather a forum for sharing general security reviews of open source
+components.
 
 For reviews that describe or reference vulnerabilities:
 
-- Vulnerabilities must already be disclosed publicly (preferably via a CVE) _AND_ either
+- Vulnerabilities must already be disclosed publicly (preferably via a CVE) **AND** either
   (a) it must be fixed OR (b) at least 90 days must have passed since it was publicly disclosed.
 
-For reviews that don't describe or reference vulnerabilities, all content should be acceptable.
+For reviews that *don't* describe or reference vulnerabilities, all content should be acceptable.
 
 ### Examples
 
