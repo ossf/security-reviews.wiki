@@ -27,6 +27,11 @@ but we also want readers of the reviews to have some trust in the content.
 When evaluating whether a submitted review meets the quality bar, maintainers
 will consider the following:
 
+* **Evidence-based**: While opinions are allowed, all opinions must be
+  clearly supported by specific evidence. That evidence could be
+  analysis of source code (showing code snippets is recommended), fuzzing results, and so on.
+  The opinions can be positive or negative, but they must be evidence based.
+
 * **Credibility**: Does the content appear to be credible? For example, if a
   review just contained the text, "Project X has lots of vulnerabilities. Don't
   use it", the maintainer should request clarification and expansion of the
